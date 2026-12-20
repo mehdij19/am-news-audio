@@ -7,7 +7,14 @@
     <language>en-us</language>
     <itunes:author>AM News Intel</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 19 Dec 2026 10:23:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:25:38 +0000</lastBuildDate>
+    <item>
+      <title>AM Awareness Cycle - 2026-12-20</title>
+      <description>[[CHAPTER: Opening]]</description>
+      <pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://mehdij19.github.io/am-news-audio/episodes/episode_2026-12-20.mp3" length="3156353" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_2026-12-20.mp3</guid>
+    </item>
     <item>
       <title>AM Awareness Cycle - 2026-12-19</title>
       <description>[[CHAPTER: Opening]]</description>
@@ -210,13 +217,6 @@
       <pubDate>Wed, 25 Nov 2026 13:00:00 +0000</pubDate>
       <enclosure url="https://mehdij19.github.io/am-news-audio/episodes/episode_2026-11-25.mp3" length="11631567" type="audio/mpeg" />
       <guid isPermaLink="false">episode_2026-11-25.mp3</guid>
-    </item>
-    <item>
-      <title>AM Awareness Cycle - 2026-11-24</title>
-      <description># Narrated digest — 24 November 2026</description>
-      <pubDate>Tue, 24 Nov 2026 13:00:00 +0000</pubDate>
-      <enclosure url="https://mehdij19.github.io/am-news-audio/episodes/episode_2026-11-24.mp3" length="22757036" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_2026-11-24.mp3</guid>
     </item>
   </channel>
 </rss>
