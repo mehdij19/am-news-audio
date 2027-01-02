@@ -7,7 +7,21 @@
     <language>en-us</language>
     <itunes:author>AM News Intel</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Fri, 01 Jan 2027 10:29:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:21:13 +0000</lastBuildDate>
+    <item>
+      <title>AM Awareness Cycle - 2027-01-02</title>
+      <description>[[CHAPTER: Opening]]</description>
+      <pubDate>Sat, 02 Jan 2027 13:00:00 +0000</pubDate>
+      <enclosure url="https://mehdij19.github.io/am-news-audio/episodes/episode_2027-01-02.mp3" length="3232557" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_2027-01-02.mp3</guid>
+    </item>
+    <item>
+      <title>AM Weekly Roundup - Dec 26 to Jan 1, 2027</title>
+      <description>[[CHAPTER: Opening]]</description>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+      <enclosure url="https://mehdij19.github.io/am-news-audio/episodes/episode_weekly_2027-01-02.mp3" length="4230492" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_weekly_2027-01-02.mp3</guid>
+    </item>
     <item>
       <title>AM Awareness Cycle - 2027-01-01</title>
       <description>[[CHAPTER: Opening]]</description>
@@ -203,20 +217,6 @@
       <pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
       <enclosure url="https://mehdij19.github.io/am-news-audio/episodes/episode_2026-12-08.mp3" length="19477301" type="audio/mpeg" />
       <guid isPermaLink="false">episode_2026-12-08.mp3</guid>
-    </item>
-    <item>
-      <title>AM Awareness Cycle - 2026-12-07</title>
-      <description>[[CHAPTER: The intelligence angle]]</description>
-      <pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
-      <enclosure url="https://mehdij19.github.io/am-news-audio/episodes/episode_2026-12-07.mp3" length="18395716" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_2026-12-07.mp3</guid>
-    </item>
-    <item>
-      <title>AM Awareness Cycle - 2026-12-06</title>
-      <description>[[CHAPTER: The intelligence angle]]</description>
-      <pubDate>Sun, 06 Dec 2026 13:00:00 +0000</pubDate>
-      <enclosure url="https://mehdij19.github.io/am-news-audio/episodes/episode_2026-12-06.mp3" length="7178749" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_2026-12-06.mp3</guid>
     </item>
   </channel>
 </rss>
